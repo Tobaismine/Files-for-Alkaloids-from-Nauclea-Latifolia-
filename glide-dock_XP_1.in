@@ -1,0 +1,7 @@
+DOCKING_METHOD   mininplace
+FORCEFIELD   OPLS_2005
+GRIDFILE   "C:\Users\Toba\Desktop\Walter Sisulu\Project 4 Cardiovascular\repeated_my_style\glide-grid_1\glide-grid_1.zip"
+LIGANDFILE   glide-dock_XP_1.maegz
+POSTDOCK_XP_DELE   0.5
+PRECISION   XP
+WRITE_XP_DESC   False

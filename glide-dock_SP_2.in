@@ -1,0 +1,4 @@
+FORCEFIELD   OPLS_2005
+GRIDFILE   "C:\Users\Toba\Desktop\Walter Sisulu\sent_WSU\Project 4 Cardiovascular\repeated_my_style\glide-grid_1\glide-grid_1.zip"
+LIGANDFILE   glide-dock_SP_2.maegz
+PRECISION   SP
